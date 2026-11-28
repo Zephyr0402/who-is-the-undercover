@@ -1,7 +1,7 @@
 [
   {
-    "civilian": "waffle",
-    "undercover": "pancake"
+    "civilian": "pancake",
+    "undercover": "waffle"
   },
   {
     "civilian": "pizza",
@@ -13,14 +13,14 @@
   },
   {
     "civilian": "burger",
-    "undercover": "sandwich"
+    "undercover": "hot dog"
   },
   {
     "civilian": "sushi",
     "undercover": "sashimi"
   },
   {
-    "civilian": "donut",
+    "civilian": "doughnut",
     "undercover": "bagel"
   },
   {
@@ -29,7 +29,7 @@
   },
   {
     "civilian": "brownie",
-    "undercover": "fudge"
+    "undercover": "chocolate cake"
   },
   {
     "civilian": "bacon",
@@ -44,20 +44,20 @@
     "undercover": "breadstick"
   },
   {
-    "civilian": "ranch dressing",
-    "undercover": "blue cheese dressing"
+    "civilian": "mayonnaise",
+    "undercover": "sour cream"
   },
   {
     "civilian": "cornbread",
-    "undercover": "biscuit"
+    "undercover": "dinner roll"
   },
   {
     "civilian": "mac and cheese",
     "undercover": "grilled cheese"
   },
   {
-    "civilian": "BBQ ribs",
-    "undercover": "BBQ wings"
+    "civilian": "barbecue ribs",
+    "undercover": "chicken wings"
   },
   {
     "civilian": "dolphin",
@@ -65,7 +65,7 @@
   },
   {
     "civilian": "cat",
-    "undercover": "tiger"
+    "undercover": "rabbit"
   },
   {
     "civilian": "dog",
@@ -73,7 +73,7 @@
   },
   {
     "civilian": "eagle",
-    "undercover": "hawk"
+    "undercover": "owl"
   },
   {
     "civilian": "octopus",
@@ -84,12 +84,12 @@
     "undercover": "crocodile"
   },
   {
-    "civilian": "bison",
-    "undercover": "buffalo"
+    "civilian": "goat",
+    "undercover": "sheep"
   },
   {
     "civilian": "raccoon",
-    "undercover": "possum"
+    "undercover": "skunk"
   },
   {
     "civilian": "chipmunk",
@@ -101,147 +101,147 @@
   },
   {
     "civilian": "moose",
-    "undercover": "elk"
+    "undercover": "deer"
   },
   {
-    "civilian": "TikTok",
-    "undercover": "Instagram Reels"
+    "civilian": "laptop",
+    "undercover": "tablet"
   },
   {
-    "civilian": "iPhone",
-    "undercover": "Android"
+    "civilian": "smartphone",
+    "undercover": "smartwatch"
   },
   {
-    "civilian": "Netflix",
-    "undercover": "Hulu"
+    "civilian": "television",
+    "undercover": "projector"
   },
   {
-    "civilian": "PlayStation",
-    "undercover": "Xbox"
+    "civilian": "video game console",
+    "undercover": "arcade machine"
   },
   {
-    "civilian": "Twitter",
-    "undercover": "Threads"
+    "civilian": "camera",
+    "undercover": "camcorder"
   },
   {
-    "civilian": "Google",
-    "undercover": "Bing"
+    "civilian": "headphones",
+    "undercover": "earbuds"
   },
   {
-    "civilian": "Spotify",
-    "undercover": "Apple Music"
+    "civilian": "radio show",
+    "undercover": "podcast"
   },
   {
-    "civilian": "Uber",
-    "undercover": "Lyft"
+    "civilian": "taxi",
+    "undercover": "limousine"
   },
   {
-    "civilian": "ChatGPT",
-    "undercover": "Claude"
+    "civilian": "printer",
+    "undercover": "photocopier"
   },
   {
-    "civilian": "Discord",
-    "undercover": "Slack"
+    "civilian": "email",
+    "undercover": "text message"
   },
   {
-    "civilian": "Venmo",
-    "undercover": "Cash App"
+    "civilian": "credit card",
+    "undercover": "gift card"
   },
   {
-    "civilian": "Reddit",
-    "undercover": "Quora"
+    "civilian": "photo album",
+    "undercover": "scrapbook"
   },
   {
-    "civilian": "jealousy",
-    "undercover": "envy"
+    "civilian": "sunrise",
+    "undercover": "sunset"
   },
   {
-    "civilian": "freedom",
-    "undercover": "independence"
+    "civilian": "raincoat",
+    "undercover": "umbrella"
   },
   {
-    "civilian": "joy",
-    "undercover": "happiness"
+    "civilian": "gloves",
+    "undercover": "mittens"
   },
   {
-    "civilian": "courage",
-    "undercover": "bravery"
+    "civilian": "bell",
+    "undercover": "whistle"
   },
   {
-    "civilian": "fear",
-    "undercover": "terror"
+    "civilian": "doorbell",
+    "undercover": "alarm clock"
   },
   {
-    "civilian": "nostalgia",
-    "undercover": "homesickness"
+    "civilian": "flashlight",
+    "undercover": "lantern"
   },
   {
-    "civilian": "pride",
-    "undercover": "arrogance"
+    "civilian": "sponge",
+    "undercover": "dishcloth"
   },
   {
-    "civilian": "wisdom",
-    "undercover": "knowledge"
+    "civilian": "toothbrush",
+    "undercover": "dental floss"
   },
   {
-    "civilian": "luck",
-    "undercover": "fate"
+    "civilian": "shampoo",
+    "undercover": "conditioner"
   },
   {
-    "civilian": "empathy",
-    "undercover": "sympathy"
+    "civilian": "lotion",
+    "undercover": "sunscreen"
   },
   {
-    "civilian": "guilt",
-    "undercover": "shame"
+    "civilian": "toaster",
+    "undercover": "microwave"
   },
   {
-    "civilian": "New York",
-    "undercover": "Los Angeles"
+    "civilian": "library",
+    "undercover": "bookstore"
   },
   {
-    "civilian": "Times Square",
-    "undercover": "Hollywood Boulevard"
+    "civilian": "cafe",
+    "undercover": "bakery"
   },
   {
-    "civilian": "Grand Canyon",
-    "undercover": "Niagara Falls"
+    "civilian": "zoo",
+    "undercover": "aquarium"
   },
   {
-    "civilian": "Disneyland",
-    "undercover": "Universal Studios"
+    "civilian": "theme park",
+    "undercover": "water park"
   },
   {
-    "civilian": "Las Vegas",
-    "undercover": "Atlantic City"
+    "civilian": "hotel",
+    "undercover": "hostel"
   },
   {
-    "civilian": "Central Park",
-    "undercover": "Golden Gate Park"
+    "civilian": "playground",
+    "undercover": "schoolyard"
   },
   {
-    "civilian": "Yellowstone",
-    "undercover": "Yosemite"
+    "civilian": "museum",
+    "undercover": "gallery"
   },
   {
-    "civilian": "Harvard",
-    "undercover": "Yale"
+    "civilian": "college",
+    "undercover": "high school"
   },
   {
-    "civilian": "Wall Street",
-    "undercover": "Silicon Valley"
+    "civilian": "train station",
+    "undercover": "bus station"
   },
   {
-    "civilian": "Mount Rushmore",
-    "undercover": "Statue of Liberty"
+    "civilian": "mountain",
+    "undercover": "volcano"
   },
   {
-    "civilian": "Miami Beach",
-    "undercover": "Malibu"
+    "civilian": "lake",
+    "undercover": "pond"
   },
   {
-    "civilian": "football",
-    "undercover": "rugby"
+    "civilian": "rugby",
+    "undercover": "soccer"
   },
   {
     "civilian": "baseball",
@@ -252,151 +252,151 @@
     "undercover": "volleyball"
   },
   {
-    "civilian": "Super Bowl",
-    "undercover": "World Series"
+    "civilian": "football helmet",
+    "undercover": "bicycle helmet"
   },
   {
-    "civilian": "NFL",
-    "undercover": "NBA"
+    "civilian": "ski boots",
+    "undercover": "ice skates"
   },
   {
-    "civilian": "quarterback",
-    "undercover": "pitcher"
+    "civilian": "cricket bat",
+    "undercover": "baseball bat"
   },
   {
-    "civilian": "NASCAR",
-    "undercover": "Formula 1"
+    "civilian": "race car",
+    "undercover": "go-kart"
   },
   {
-    "civilian": "surfing",
-    "undercover": "skateboarding"
+    "civilian": "surfboard",
+    "undercover": "skateboard"
   },
   {
     "civilian": "wrestling",
     "undercover": "boxing"
   },
   {
-    "civilian": "touchdown",
-    "undercover": "home run"
+    "civilian": "tennis",
+    "undercover": "badminton"
   },
   {
-    "civilian": "March Madness",
-    "undercover": "World Cup"
+    "civilian": "swimming",
+    "undercover": "diving"
   },
   {
-    "civilian": "hip-hop",
-    "undercover": "R&B"
+    "civilian": "rap",
+    "undercover": "beatboxing"
   },
   {
-    "civilian": "rock",
-    "undercover": "metal"
+    "civilian": "piano",
+    "undercover": "keyboard"
   },
   {
-    "civilian": "country",
-    "undercover": "folk"
+    "civilian": "violin",
+    "undercover": "cello"
   },
   {
     "civilian": "guitar",
-    "undercover": "bass"
+    "undercover": "ukulele"
   },
   {
-    "civilian": "Grammy Awards",
-    "undercover": "MTV VMAs"
+    "civilian": "microphone",
+    "undercover": "speaker"
   },
   {
-    "civilian": "Taylor Swift",
-    "undercover": "Beyoncé"
+    "civilian": "concert",
+    "undercover": "music festival"
   },
   {
-    "civilian": "Coachella",
-    "undercover": "Lollapalooza"
+    "civilian": "ballet",
+    "undercover": "ice dancing"
   },
   {
-    "civilian": "Drake",
-    "undercover": "Kendrick Lamar"
+    "civilian": "choir",
+    "undercover": "marching band"
   },
   {
-    "civilian": "Elvis Presley",
-    "undercover": "Michael Jackson"
+    "civilian": "tambourine",
+    "undercover": "maracas"
   },
   {
     "civilian": "vinyl record",
     "undercover": "cassette tape"
   },
   {
-    "civilian": "Star Wars",
-    "undercover": "Star Trek"
+    "civilian": "comic strip",
+    "undercover": "cartoon"
   },
   {
-    "civilian": "Marvel",
-    "undercover": "DC"
+    "civilian": "storybook",
+    "undercover": "novel"
   },
   {
-    "civilian": "Harry Potter",
-    "undercover": "Lord of the Rings"
+    "civilian": "magazine",
+    "undercover": "newspaper"
   },
   {
-    "civilian": "Oscar",
-    "undercover": "Golden Globe"
+    "civilian": "documentary",
+    "undercover": "news report"
   },
   {
-    "civilian": "Pixar",
-    "undercover": "DreamWorks"
+    "civilian": "puppet",
+    "undercover": "stuffed animal"
   },
   {
-    "civilian": "Jurassic Park",
-    "undercover": "King Kong"
+    "civilian": "building blocks",
+    "undercover": "jigsaw puzzle"
   },
   {
-    "civilian": "The Godfather",
-    "undercover": "Scarface"
+    "civilian": "playing cards",
+    "undercover": "dominoes"
   },
   {
-    "civilian": "Rocky",
-    "undercover": "Rambo"
+    "civilian": "costume",
+    "undercover": "uniform"
   },
   {
-    "civilian": "Batman",
-    "undercover": "Spider-Man"
+    "civilian": "wizard",
+    "undercover": "magician"
   },
   {
-    "civilian": "Toy Story",
-    "undercover": "Shrek"
+    "civilian": "pirate",
+    "undercover": "sailor"
   },
   {
-    "civilian": "Disney princess",
-    "undercover": "Barbie"
+    "civilian": "detective",
+    "undercover": "police officer"
   },
   {
-    "civilian": "Halloween",
-    "undercover": "Día de los Muertos"
+    "civilian": "firefighter",
+    "undercover": "paramedic"
   },
   {
-    "civilian": "Fortnite",
-    "undercover": "Minecraft"
+    "civilian": "doctor",
+    "undercover": "dentist"
   },
   {
-    "civilian": "Super Mario",
-    "undercover": "Sonic"
+    "civilian": "chef",
+    "undercover": "baker"
   },
   {
-    "civilian": "Pokémon",
-    "undercover": "Digimon"
+    "civilian": "teacher",
+    "undercover": "tutor"
   },
   {
-    "civilian": "meme",
-    "undercover": "GIF"
+    "civilian": "pencil",
+    "undercover": "pen"
   },
   {
-    "civilian": "Comic-Con",
-    "undercover": "E3"
+    "civilian": "eraser",
+    "undercover": "correction tape"
   },
   {
     "civilian": "emoji",
     "undercover": "sticker"
   },
   {
-    "civilian": "Black Friday",
-    "undercover": "Cyber Monday"
+    "civilian": "birthday party",
+    "undercover": "wedding reception"
   }
 ]

@@ -1,22 +1,82 @@
 [
-  {"civilian": "iPhone", "undercover": "Android"},
-  {"civilian": "Pizza", "undercover": "Burger"},
-  {"civilian": "Coffee", "undercover": "Tea"},
-  {"civilian": "Beach", "undercover": "Pool"},
-  {"civilian": "Dog", "undercover": "Cat"},
-  {"civilian": "Sun", "undercover": "Moon"},
-  {"civilian": "Car", "undercover": "Bike"},
-  {"civilian": "Summer", "undercover": "Winter"},
-  {"civilian": "Movie", "undercover": "Drama"},
-  {"civilian": "WeChat", "undercover": "WhatsApp"},
-  {"civilian": "Football", "undercover": "Basketball"},
-  {"civilian": "Mountains", "undercover": "Beach"},
-  {"civilian": "Train", "undercover": "Plane"},
-  {"civilian": "Book", "undercover": "Magazine"},
-  {"civilian": "Guitar", "undercover": "Piano"},
-  {"civilian": "Chocolate", "undercover": "Candy"},
-  {"civilian": "Nike", "undercover": "Adidas"},
-  {"civilian": "Hospital", "undercover": "Clinic"},
-  {"civilian": "Police", "undercover": "Detective"},
-  {"civilian": "Teacher", "undercover": "Professor"}
+  {
+    "civilian": "pancake",
+    "undercover": "waffle"
+  },
+  {
+    "civilian": "coffee",
+    "undercover": "tea"
+  },
+  {
+    "civilian": "doughnut",
+    "undercover": "bagel"
+  },
+  {
+    "civilian": "bacon",
+    "undercover": "ham"
+  },
+  {
+    "civilian": "dolphin",
+    "undercover": "whale"
+  },
+  {
+    "civilian": "dog",
+    "undercover": "wolf"
+  },
+  {
+    "civilian": "octopus",
+    "undercover": "squid"
+  },
+  {
+    "civilian": "turkey",
+    "undercover": "chicken"
+  },
+  {
+    "civilian": "smartphone",
+    "undercover": "smartwatch"
+  },
+  {
+    "civilian": "headphones",
+    "undercover": "earbuds"
+  },
+  {
+    "civilian": "sunrise",
+    "undercover": "sunset"
+  },
+  {
+    "civilian": "raincoat",
+    "undercover": "umbrella"
+  },
+  {
+    "civilian": "gloves",
+    "undercover": "mittens"
+  },
+  {
+    "civilian": "flashlight",
+    "undercover": "lantern"
+  },
+  {
+    "civilian": "lotion",
+    "undercover": "sunscreen"
+  },
+  {
+    "civilian": "library",
+    "undercover": "bookstore"
+  },
+  {
+    "civilian": "zoo",
+    "undercover": "aquarium"
+  },
+  {
+    "civilian": "rugby",
+    "undercover": "soccer"
+  },
+  {
+    "civilian": "piano",
+    "undercover": "keyboard"
+  },
+  {
+    "civilian": "pencil",
+    "undercover": "pen"
+  }
 ]
