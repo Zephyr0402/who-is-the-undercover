@@ -9,13 +9,14 @@
     "icon": "./assets/icon.png",
     "ios": {
       "bundleIdentifier": "com.bvshen.undercover",
-      "buildNumber": "4",
+      "buildNumber": "5",
       "supportsTablet": false,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSAppTransportSecurity": {
           "NSAllowsLocalNetworking": true
-        }
+        },
+        "CFBundleDisplayName": "Undercover"
       }
     },
     "android": {
@@ -25,6 +26,20 @@
       "bundler": "metro",
       "output": "single",
       "favicon": "./assets/favicon.png"
+    },
+    "locales": {
+      "en": {
+        "ios": {
+          "CFBundleDisplayName": "Undercover",
+          "CFBundleName": "Undercover"
+        }
+      },
+      "zh-Hans": {
+        "ios": {
+          "CFBundleDisplayName": "谁是卧底",
+          "CFBundleName": "谁是卧底"
+        }
+      }
     }
   }
 }
